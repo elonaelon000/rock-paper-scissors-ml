@@ -174,7 +174,11 @@ Run the prediction script with an image:
 python src/predict.py path/to/image.jpg
 ```
 
-The script outputs the predicted class and its confidence score.
+Run these commands from the repository root and replace `path/to/image.jpg` with the path to your own image.
+
+The script converts the image to RGB, resizes and center-crops it to 224 × 224 pixels, and normalizes pixel values to [-1, 1] before prediction. It prints the predicted gesture and its confidence as a percentage.
+
+For best results, use a clear image containing one hand gesture. The confidence is the model's highest output score, not a guarantee that the prediction is correct; the model always selects one of the three trained classes, even for unrelated images.
 
 ## Project Goal
 
